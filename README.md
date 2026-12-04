@@ -21,7 +21,21 @@ Vokabeltrainer is a native SwiftUI app I built to help with my own Latin studies
 
 It's also the first app I've ever built. I work in IT as an Apple platform and Jamf engineer, not as a software developer, so I approached it the way I approach any change to a managed fleet: describe the goal clearly, build in small steps with Claude Code, review every change, test it on each platform, and keep iterating until it behaves the way users expect.
 
-The interface is in German, and the vocabulary is Latin to German.
+The interface is in German, and the vocabulary is Latin to German. The word list follows the *Ars Latina 2* textbook (Schöningh). This is a private study aid and is not affiliated with the publisher.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/start.png" width="49%" alt="Start screen">
+  <img src="docs/screenshots/blitz.png" width="49%" alt="Blitz round with four answer choices">
+</p>
+<p align="center">
+  <img src="docs/screenshots/memory.png" width="49%" alt="Memory game">
+  <img src="docs/screenshots/hangman.png" width="49%" alt="Hangman game">
+</p>
+<p align="center">
+  <img src="docs/screenshots/about.png" width="30%" alt="About window">
+</p>
 
 ## Features
 
