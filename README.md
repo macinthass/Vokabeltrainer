@@ -10,6 +10,8 @@
 ![Swift](https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-0A84FF)
 ![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-D97757)
+![Version](https://img.shields.io/badge/version-1.0-2E7D32)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 </div>
 
@@ -97,6 +99,10 @@ The interface is in German, and the vocabulary is Latin to German. The word list
 1. Clone the repository.
 2. Open `Vokabeltrainer.xcodeproj` in a current version of Xcode.
 3. Choose a Mac, iPhone or iPad destination and press Run.
+
+## License
+
+The source code is released under the [MIT License](LICENSE). The vocabulary list in `vokabeln.json` follows the *Ars Latina 2* textbook and is not covered by that license.
 
 ## Author
 
