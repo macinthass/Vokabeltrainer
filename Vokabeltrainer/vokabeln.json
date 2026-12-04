@@ -1,0 +1,2459 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "latin": "naufragus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "schiffbrüchig",
+    "note": "vgl.: nāvis, nauta"
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "latin": "causā (beim Gen., nachgestellt)",
+    "forms": "",
+    "isVerb": false,
+    "german": "(aus dem Grunde), wegen",
+    "note": ""
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "latin": "intellegere (unregelm.)",
+    "forms": "intellegō, intellēxī, intellēctus",
+    "isVerb": true,
+    "german": "einsehen, erkennen",
+    "note": ""
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "latin": "dormīre",
+    "forms": "dormiō, dormīvī, dormītum",
+    "isVerb": true,
+    "german": "schlafen",
+    "note": ""
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "latin": "ut",
+    "forms": "",
+    "isVerb": false,
+    "german": "wie",
+    "note": ""
+  },
+  {
+    "id": 6,
+    "chapter": 1,
+    "latin": "oculus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Auge (vgl. „Monokel“)",
+    "note": ""
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "latin": "cōgitāre",
+    "forms": "cōgitō, cōgitāvī, cōgitātus",
+    "isVerb": true,
+    "german": "denken, überlegen",
+    "note": ""
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "latin": "creāre",
+    "forms": "creō, creāvī, creātus",
+    "isVerb": true,
+    "german": "erschaffen, wählen (vgl. „Kreatur“)",
+    "note": ""
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "latin": "facultās, -tātis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Fähigkeit, Möglichkeit",
+    "note": "vgl.: facilis"
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "latin": "exercēre",
+    "forms": "-eō, -uī, -itus",
+    "isVerb": true,
+    "german": "üben",
+    "note": "vgl.: exercitus, arcēre, coercēre"
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "latin": "salīre (unregelm.)",
+    "forms": "saliō, saluī, saltum",
+    "isVerb": true,
+    "german": "springen",
+    "note": "vgl.: saltāre"
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "latin": "atque",
+    "forms": "",
+    "isVerb": false,
+    "german": "und",
+    "note": ""
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "latin": "tacēre",
+    "forms": "taceō, tacuī, tacitus",
+    "isVerb": true,
+    "german": "schweigen, verschweigen",
+    "note": ""
+  },
+  {
+    "id": 14,
+    "chapter": 2,
+    "latin": "arcessere",
+    "forms": "arcessō, arcessīvī, arcessītus",
+    "isVerb": true,
+    "german": "herbeiholen, kommen lassen",
+    "note": ""
+  },
+  {
+    "id": 15,
+    "chapter": 2,
+    "latin": "capessere",
+    "forms": "capessō, capessīvī, capessītus",
+    "isVerb": true,
+    "german": "ergreifen",
+    "note": ""
+  },
+  {
+    "id": 16,
+    "chapter": 2,
+    "latin": "lacessere",
+    "forms": "lacessō, lacessīvī, lacessītus",
+    "isVerb": true,
+    "german": "reizen; herausfordern",
+    "note": ""
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "latin": "petere",
+    "forms": "petō, petīvī, petītus",
+    "isVerb": true,
+    "german": "etwas zu ergreifen suchen, erstreben, angreifen, bitten",
+    "note": ""
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "latin": "quaerere",
+    "forms": "quaerō, quaesīvī, quaesītus",
+    "isVerb": true,
+    "german": "suchen, zu erfahren suchen",
+    "note": ""
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "latin": "terere",
+    "forms": "terō, trīvī, trītus",
+    "isVerb": true,
+    "german": "reiben, abnutzen, vergeuden",
+    "note": ""
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "latin": "serere",
+    "forms": "serō, sēvī, satus",
+    "isVerb": true,
+    "german": "säen, pflanzen",
+    "note": ""
+  },
+  {
+    "id": 21,
+    "chapter": 2,
+    "latin": "cernere",
+    "forms": "cernō, crēvī, crētus",
+    "isVerb": true,
+    "german": "scheiden, sichten, sehen",
+    "note": ""
+  },
+  {
+    "id": 22,
+    "chapter": 2,
+    "latin": "spernere",
+    "forms": "spernō, sprēvī, sprētus",
+    "isVerb": true,
+    "german": "verachten",
+    "note": ""
+  },
+  {
+    "id": 23,
+    "chapter": 2,
+    "latin": "sternere",
+    "forms": "sternō, strāvī, strātus",
+    "isVerb": true,
+    "german": "hinbreiten, -strecken, ausbreiten",
+    "note": ""
+  },
+  {
+    "id": 24,
+    "chapter": 2,
+    "latin": "sinere",
+    "forms": "sinō, sīvī, situs",
+    "isVerb": true,
+    "german": "lassen, zulassen",
+    "note": ""
+  },
+  {
+    "id": 25,
+    "chapter": 2,
+    "latin": "lēgātus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Gesandte",
+    "note": ""
+  },
+  {
+    "id": 26,
+    "chapter": 2,
+    "latin": "arātrum, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Pflug",
+    "note": "vgl.: arāre"
+  },
+  {
+    "id": 27,
+    "chapter": 2,
+    "latin": "proeliō (Abl.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "zum Kampfe",
+    "note": ""
+  },
+  {
+    "id": 28,
+    "chapter": 2,
+    "latin": "advena, -ae m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Ankömmling, der Fremde",
+    "note": ""
+  },
+  {
+    "id": 29,
+    "chapter": 2,
+    "latin": "hospitium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Gastfreundschaft",
+    "note": "vgl.: hospes"
+  },
+  {
+    "id": 30,
+    "chapter": 2,
+    "latin": "viam terere",
+    "forms": "",
+    "isVerb": false,
+    "german": "(einen Weg abnutzen), einen Weg oft gehen",
+    "note": ""
+  },
+  {
+    "id": 31,
+    "chapter": 2,
+    "latin": "ovis, -is, -ium f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Schaf",
+    "note": ""
+  },
+  {
+    "id": 32,
+    "chapter": 2,
+    "latin": "albus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "weiß",
+    "note": ""
+  },
+  {
+    "id": 33,
+    "chapter": 2,
+    "latin": "niger, nigra, nigrum",
+    "forms": "",
+    "isVerb": false,
+    "german": "schwarz",
+    "note": ""
+  },
+  {
+    "id": 34,
+    "chapter": 2,
+    "latin": "viātor, -ōris m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Wanderer",
+    "note": ""
+  },
+  {
+    "id": 35,
+    "chapter": 2,
+    "latin": "fatīgātus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "müde",
+    "note": ""
+  },
+  {
+    "id": 36,
+    "chapter": 2,
+    "latin": "humī (Lokativ)",
+    "forms": "",
+    "isVerb": false,
+    "german": "auf der Erde, auf dem Boden",
+    "note": ""
+  },
+  {
+    "id": 37,
+    "chapter": 2,
+    "latin": "dēsinere",
+    "forms": "dēsinō, dēsiī, dēsitus",
+    "isVerb": true,
+    "german": "ablassen, aufhören",
+    "note": ""
+  },
+  {
+    "id": 38,
+    "chapter": 2,
+    "latin": "īnserere",
+    "forms": "īnserō, īnsēvī, īnsitus",
+    "isVerb": true,
+    "german": "einsäen, einpflanzen",
+    "note": ""
+  },
+  {
+    "id": 39,
+    "chapter": 2,
+    "latin": "dēcernere",
+    "forms": "dēcernō, dēcrēvī, dēcrētus",
+    "isVerb": true,
+    "german": "entscheiden, beschließen",
+    "note": ""
+  },
+  {
+    "id": 40,
+    "chapter": 2,
+    "latin": "prōsternere",
+    "forms": "prōsternō, prōstrāvī, prōstrātus",
+    "isVerb": true,
+    "german": "niederstrecken",
+    "note": ""
+  },
+  {
+    "id": 41,
+    "chapter": 2,
+    "latin": "cicāda, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Grille, die Zikade",
+    "note": ""
+  },
+  {
+    "id": 42,
+    "chapter": 2,
+    "latin": "formīca, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Ameise",
+    "note": ""
+  },
+  {
+    "id": 43,
+    "chapter": 2,
+    "latin": "gelidus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "kalt, eisig",
+    "note": ""
+  },
+  {
+    "id": 44,
+    "chapter": 2,
+    "latin": "vēnit",
+    "forms": "",
+    "isVerb": false,
+    "german": "(er, sie, es) kam",
+    "note": ""
+  },
+  {
+    "id": 45,
+    "chapter": 2,
+    "latin": "arbor, -oris f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Baum",
+    "note": ""
+  },
+  {
+    "id": 46,
+    "chapter": 2,
+    "latin": "rāmus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Ast, der Zweig",
+    "note": ""
+  },
+  {
+    "id": 47,
+    "chapter": 2,
+    "latin": "neque umquam",
+    "forms": "",
+    "isVerb": false,
+    "german": "und niemals (wörtlich?)",
+    "note": ""
+  },
+  {
+    "id": 48,
+    "chapter": 3,
+    "latin": "serere",
+    "forms": "serō, seruī, sertus",
+    "isVerb": true,
+    "german": "reihen, knüpfen (vgl. „Serie“)",
+    "note": ""
+  },
+  {
+    "id": 49,
+    "chapter": 3,
+    "latin": "dēserere",
+    "forms": "dēserō, dēseruī, dēsertus",
+    "isVerb": true,
+    "german": "im Stich lassen",
+    "note": ""
+  },
+  {
+    "id": 50,
+    "chapter": 3,
+    "latin": "alere",
+    "forms": "alō, aluī, altus",
+    "isVerb": true,
+    "german": "nähren, ernähren",
+    "note": ""
+  },
+  {
+    "id": 51,
+    "chapter": 3,
+    "latin": "cōnsulere",
+    "forms": "cōnsulō, cōnsuluī, cōnsultus",
+    "isVerb": true,
+    "german": "1. jmd. um Rat fragen (m. Akk.); 2. sorgen für (m. Dat.)",
+    "note": ""
+  },
+  {
+    "id": 52,
+    "chapter": 3,
+    "latin": "incumbere",
+    "forms": "incumbō, incubuī, incubitum",
+    "isVerb": true,
+    "german": "sich verlegen auf, sich widmen",
+    "note": ""
+  },
+  {
+    "id": 53,
+    "chapter": 3,
+    "latin": "gīgnere",
+    "forms": "gīgnō, genuī, genitus",
+    "isVerb": true,
+    "german": "erzeugen, hervorbringen",
+    "note": ""
+  },
+  {
+    "id": 54,
+    "chapter": 3,
+    "latin": "pōnere",
+    "forms": "pōnō, posuī, positus",
+    "isVerb": true,
+    "german": "legen, stellen, setzen",
+    "note": ""
+  },
+  {
+    "id": 55,
+    "chapter": 3,
+    "latin": "lupa, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Wölfin",
+    "note": ""
+  },
+  {
+    "id": 56,
+    "chapter": 3,
+    "latin": "ōrāculum, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Orakel, die Weissagung",
+    "note": "vgl.: ōrāre"
+  },
+  {
+    "id": 57,
+    "chapter": 3,
+    "latin": "Delphī, -ōrum m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Delphi (griechische Orakelstätte)",
+    "note": ""
+  },
+  {
+    "id": 58,
+    "chapter": 3,
+    "latin": "Delphicus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "delphisch, aus Delphi",
+    "note": ""
+  },
+  {
+    "id": 59,
+    "chapter": 3,
+    "latin": "lūxuria, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Genußsucht, die Üppigkeit (Luxus)",
+    "note": ""
+  },
+  {
+    "id": 60,
+    "chapter": 3,
+    "latin": "avāritia, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Geiz, die Habsucht",
+    "note": ""
+  },
+  {
+    "id": 61,
+    "chapter": 3,
+    "latin": "pōnere rem in ātriō",
+    "forms": "",
+    "isVerb": false,
+    "german": "eine Sache in der Halle aufstellen, eine Sache in die Halle stellen",
+    "note": ""
+  },
+  {
+    "id": 62,
+    "chapter": 3,
+    "latin": "occumbere",
+    "forms": "occumbō, occubuī, occubitum",
+    "isVerb": true,
+    "german": "niedersinken, sterben",
+    "note": ""
+  },
+  {
+    "id": 63,
+    "chapter": 3,
+    "latin": "mortem occumbere",
+    "forms": "",
+    "isVerb": false,
+    "german": "den Tod erleiden, sterben",
+    "note": ""
+  },
+  {
+    "id": 64,
+    "chapter": 3,
+    "latin": "colere",
+    "forms": "colō, coluī, cultus",
+    "isVerb": true,
+    "german": "bebauen, pflegen, verehren (vgl. „Kultur“)",
+    "note": ""
+  },
+  {
+    "id": 65,
+    "chapter": 3,
+    "latin": "impōnere",
+    "forms": "impōnō, imposuī, impositus",
+    "isVerb": true,
+    "german": "hineinlegen, auferlegen",
+    "note": ""
+  },
+  {
+    "id": 66,
+    "chapter": 3,
+    "latin": "prōcumbere",
+    "forms": "prōcumbō, prōcubuī, prōcubitum",
+    "isVerb": true,
+    "german": "sich niederwerfen",
+    "note": ""
+  },
+  {
+    "id": 67,
+    "chapter": 3,
+    "latin": "prōpōnere",
+    "forms": "prōpōnō, prōposuī, prōpositus",
+    "isVerb": true,
+    "german": "vor Augen, in Aussicht stellen",
+    "note": ""
+  },
+  {
+    "id": 68,
+    "chapter": 3,
+    "latin": "dispōnere",
+    "forms": "dispōnō, disposuī, dispositus",
+    "isVerb": true,
+    "german": "auseinanderlegen, verteilen, ordnen",
+    "note": ""
+  },
+  {
+    "id": 69,
+    "chapter": 3,
+    "latin": "flagrāre",
+    "forms": "flagrō, flagrāvī, flagrātum",
+    "isVerb": true,
+    "german": "brennen",
+    "note": ""
+  },
+  {
+    "id": 70,
+    "chapter": 3,
+    "latin": "incolere",
+    "forms": "incolō, incoluī, incultus",
+    "isVerb": true,
+    "german": "bewohnen",
+    "note": ""
+  },
+  {
+    "id": 71,
+    "chapter": 3,
+    "latin": "penātēs, -ium m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Hausgötter, die Schutzgötter, die Penaten (auch deī penātēs)",
+    "note": ""
+  },
+  {
+    "id": 72,
+    "chapter": 3,
+    "latin": "prīmum (Adv.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "zuerst",
+    "note": ""
+  },
+  {
+    "id": 73,
+    "chapter": 3,
+    "latin": "Dēlus, -ī f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Delos",
+    "note": ""
+  },
+  {
+    "id": 74,
+    "chapter": 3,
+    "latin": "ēgērunt (Perf. zu agere)",
+    "forms": "",
+    "isVerb": false,
+    "german": "sie trieben",
+    "note": ""
+  },
+  {
+    "id": 75,
+    "chapter": 3,
+    "latin": "futūrus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "zukünftig",
+    "note": ""
+  },
+  {
+    "id": 76,
+    "chapter": 3,
+    "latin": "tremere",
+    "forms": "tremō, tremuī, —",
+    "isVerb": true,
+    "german": "zittern",
+    "note": ""
+  },
+  {
+    "id": 77,
+    "chapter": 3,
+    "latin": "tot — quot",
+    "forms": "",
+    "isVerb": false,
+    "german": "so viele — wie viele",
+    "note": ""
+  },
+  {
+    "id": 78,
+    "chapter": 3,
+    "latin": "Venus, Veneris f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Venus, römische Göttin",
+    "note": ""
+  },
+  {
+    "id": 79,
+    "chapter": 3,
+    "latin": "altum, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die hohe See",
+    "note": ""
+  },
+  {
+    "id": 80,
+    "chapter": 3,
+    "latin": "error, -ōris m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Irrtum, die Irrfahrt",
+    "note": ""
+  },
+  {
+    "id": 81,
+    "chapter": 3,
+    "latin": "ōstium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Mündung",
+    "note": ""
+  },
+  {
+    "id": 82,
+    "chapter": 3,
+    "latin": "castra pōnere",
+    "forms": "",
+    "isVerb": false,
+    "german": "ein Lager aufschlagen",
+    "note": ""
+  },
+  {
+    "id": 83,
+    "chapter": 3,
+    "latin": "rēgnāre",
+    "forms": "rēgnō, rēgnāvī, rēgnātum",
+    "isVerb": true,
+    "german": "König sein, herrschen, regieren",
+    "note": "vgl.: rēx"
+  },
+  {
+    "id": 84,
+    "chapter": 3,
+    "latin": "Latīnī, -ōrum m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Latiner",
+    "note": ""
+  },
+  {
+    "id": 85,
+    "chapter": 3,
+    "latin": "gubernāre",
+    "forms": "gubernō, gubernāvī, gubernātus",
+    "isVerb": true,
+    "german": "steuern, lenken, leiten",
+    "note": ""
+  },
+  {
+    "id": 86,
+    "chapter": 4,
+    "latin": "scrībere",
+    "forms": "scrībō, scrīpsī, scrīptus",
+    "isVerb": true,
+    "german": "schreiben",
+    "note": ""
+  },
+  {
+    "id": 87,
+    "chapter": 4,
+    "latin": "nūbere",
+    "forms": "nūbō, nūpsī, nūptum",
+    "isVerb": true,
+    "german": "heiraten (von der Frau) (m. Dat.)",
+    "note": ""
+  },
+  {
+    "id": 88,
+    "chapter": 4,
+    "latin": "carpere",
+    "forms": "carpō, carpsī, carptus",
+    "isVerb": true,
+    "german": "rupfen, pflücken",
+    "note": ""
+  },
+  {
+    "id": 89,
+    "chapter": 4,
+    "latin": "dēmere",
+    "forms": "dēmō, dēmpsī, dēmptus",
+    "isVerb": true,
+    "german": "weg-, abnehmen",
+    "note": ""
+  },
+  {
+    "id": 90,
+    "chapter": 4,
+    "latin": "sūmere",
+    "forms": "sūmō, sūmpsī, sūmptus",
+    "isVerb": true,
+    "german": "nehmen, zu sich nehmen",
+    "note": ""
+  },
+  {
+    "id": 91,
+    "chapter": 4,
+    "latin": "cōmere",
+    "forms": "cōmō, cōmpsī, cōmptus",
+    "isVerb": true,
+    "german": "(zusammennehmen), ordnen, schmücken",
+    "note": ""
+  },
+  {
+    "id": 92,
+    "chapter": 4,
+    "latin": "prōmere",
+    "forms": "prōmō, prōmpsī, prōmptus",
+    "isVerb": true,
+    "german": "hervornehmen, hervorholen",
+    "note": ""
+  },
+  {
+    "id": 93,
+    "chapter": 4,
+    "latin": "contemnere",
+    "forms": "contemnō, contempsī, contemptus",
+    "isVerb": true,
+    "german": "verachten",
+    "note": ""
+  },
+  {
+    "id": 94,
+    "chapter": 4,
+    "latin": "gerere",
+    "forms": "gerō, gessī, gestus",
+    "isVerb": true,
+    "german": "tragen, ausführen (vgl. „Geste“)",
+    "note": ""
+  },
+  {
+    "id": 95,
+    "chapter": 4,
+    "latin": "ūrere",
+    "forms": "ūrō, ussī, ūstus",
+    "isVerb": true,
+    "german": "brennen, verbrennen",
+    "note": ""
+  },
+  {
+    "id": 96,
+    "chapter": 4,
+    "latin": "premere",
+    "forms": "premō, pressī, pressus",
+    "isVerb": true,
+    "german": "pressen, drücken, bedrängen (vgl. „Presse“)",
+    "note": ""
+  },
+  {
+    "id": 97,
+    "chapter": 4,
+    "latin": "ēgregius, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "auserlesen, vortrefflich",
+    "note": ""
+  },
+  {
+    "id": 98,
+    "chapter": 4,
+    "latin": "nūbere adulēscentī",
+    "forms": "",
+    "isVerb": false,
+    "german": "einen jg. Mann heiraten",
+    "note": ""
+  },
+  {
+    "id": 99,
+    "chapter": 4,
+    "latin": "mālum, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Apfel",
+    "note": "Buch: „unterscheide davon mălum“ (kurzes a)"
+  },
+  {
+    "id": 100,
+    "chapter": 4,
+    "latin": "pharetra, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Köcher",
+    "note": ""
+  },
+  {
+    "id": 101,
+    "chapter": 4,
+    "latin": "Herculēs, -is m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Herkules",
+    "note": ""
+  },
+  {
+    "id": 102,
+    "chapter": 4,
+    "latin": "clāva, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Keule, Knotenstock",
+    "note": ""
+  },
+  {
+    "id": 103,
+    "chapter": 4,
+    "latin": "rēs gerere",
+    "forms": "",
+    "isVerb": false,
+    "german": "Taten verrichten, ausführen",
+    "note": ""
+  },
+  {
+    "id": 104,
+    "chapter": 4,
+    "latin": "bene (Adv. zu bonus)",
+    "forms": "",
+    "isVerb": false,
+    "german": "gut",
+    "note": "vgl.: benignus"
+  },
+  {
+    "id": 105,
+    "chapter": 4,
+    "latin": "adūrere",
+    "forms": "adūrō, adussī, adūstus",
+    "isVerb": true,
+    "german": "anbrennen, ansengen",
+    "note": ""
+  },
+  {
+    "id": 106,
+    "chapter": 4,
+    "latin": "opprimere",
+    "forms": "opprimō, oppressī, oppressus",
+    "isVerb": true,
+    "german": "niederdrücken, unterdrücken",
+    "note": ""
+  },
+  {
+    "id": 107,
+    "chapter": 4,
+    "latin": "combūrere",
+    "forms": "combūrō, combussī, combūstus",
+    "isVerb": true,
+    "german": "verbrennen",
+    "note": ""
+  },
+  {
+    "id": 108,
+    "chapter": 4,
+    "latin": "in mātrimōnium dūcere",
+    "forms": "dūcō, dūxī, ductus",
+    "isVerb": true,
+    "german": "in die Ehe führen, heiraten (als Mann)",
+    "note": ""
+  },
+  {
+    "id": 109,
+    "chapter": 4,
+    "latin": "taurus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Stier",
+    "note": ""
+  },
+  {
+    "id": 110,
+    "chapter": 4,
+    "latin": "vitta, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Binde",
+    "note": ""
+  },
+  {
+    "id": 111,
+    "chapter": 4,
+    "latin": "iūxtā (m. Akk.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "neben",
+    "note": ""
+  },
+  {
+    "id": 112,
+    "chapter": 4,
+    "latin": "stāre (unregelm.)",
+    "forms": "stō, stetī, statum",
+    "isVerb": true,
+    "german": "stehen",
+    "note": "vgl.: statua, statim"
+  },
+  {
+    "id": 113,
+    "chapter": 4,
+    "latin": "coma, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Haar",
+    "note": ""
+  },
+  {
+    "id": 114,
+    "chapter": 4,
+    "latin": "flamma, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Flamme",
+    "note": "vgl.: inflammāre"
+  },
+  {
+    "id": 115,
+    "chapter": 4,
+    "latin": "prōdigium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Vorzeichen",
+    "note": ""
+  },
+  {
+    "id": 116,
+    "chapter": 4,
+    "latin": "sīgnificāre",
+    "forms": "sīgnificō, sīgnificāvī, sīgnificātus",
+    "isVerb": true,
+    "german": "bezeichnen, andeuten, bedeuten",
+    "note": ""
+  },
+  {
+    "id": 117,
+    "chapter": 4,
+    "latin": "venīre (unregelm.)",
+    "forms": "veniō, vēnī, ventum",
+    "isVerb": true,
+    "german": "kommen",
+    "note": ""
+  },
+  {
+    "id": 118,
+    "chapter": 4,
+    "latin": "Latīnus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "latinisch, lateinisch",
+    "note": "vgl.: Latīnī, Latium"
+  },
+  {
+    "id": 119,
+    "chapter": 4,
+    "latin": "appārēre",
+    "forms": "appāreō, appāruī, —",
+    "isVerb": true,
+    "german": "erscheinen, sich zeigen",
+    "note": ""
+  },
+  {
+    "id": 120,
+    "chapter": 4,
+    "latin": "profugus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "flüchtig",
+    "note": "vgl.: fuga, fugāre"
+  },
+  {
+    "id": 121,
+    "chapter": 4,
+    "latin": "profugus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Flüchtling",
+    "note": ""
+  },
+  {
+    "id": 122,
+    "chapter": 4,
+    "latin": "investīgāre",
+    "forms": "investīgō, investīgāvī, investīgātus",
+    "isVerb": true,
+    "german": "aufspüren",
+    "note": ""
+  },
+  {
+    "id": 123,
+    "chapter": 4,
+    "latin": "patris esse",
+    "forms": "",
+    "isVerb": false,
+    "german": "Eigentum des Vaters sein; dem Vater gehören",
+    "note": ""
+  },
+  {
+    "id": 124,
+    "chapter": 4,
+    "latin": "metus, -ūs m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Furcht",
+    "note": ""
+  },
+  {
+    "id": 125,
+    "chapter": 4,
+    "latin": "bellum gerere",
+    "forms": "",
+    "isVerb": false,
+    "german": "Krieg führen",
+    "note": ""
+  },
+  {
+    "id": 126,
+    "chapter": 4,
+    "latin": "Alba Longa, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Alba Longa (Stadt in Latium)",
+    "note": ""
+  },
+  {
+    "id": 127,
+    "chapter": 4,
+    "latin": "gallīna, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Henne, das Huhn",
+    "note": ""
+  },
+  {
+    "id": 128,
+    "chapter": 4,
+    "latin": "malē (Adv. zu malus)",
+    "forms": "",
+    "isVerb": false,
+    "german": "schlecht",
+    "note": ""
+  },
+  {
+    "id": 129,
+    "chapter": 5,
+    "latin": "dīvidere",
+    "forms": "dīvidō, dīvīsī, dīvīsus",
+    "isVerb": true,
+    "german": "trennen, teilen, verteilen (vgl. „Division“)",
+    "note": ""
+  },
+  {
+    "id": 130,
+    "chapter": 5,
+    "latin": "claudere",
+    "forms": "claudō, clausī, clausus",
+    "isVerb": true,
+    "german": "schließen (vgl. „Klausel“)",
+    "note": ""
+  },
+  {
+    "id": 131,
+    "chapter": 5,
+    "latin": "laedere",
+    "forms": "laedō, laesī, laesus",
+    "isVerb": true,
+    "german": "stoßen, verletzen, beschädigen (vgl. „lädieren“)",
+    "note": ""
+  },
+  {
+    "id": 132,
+    "chapter": 5,
+    "latin": "lūdere",
+    "forms": "lūdō, lūsī, lūsus",
+    "isVerb": true,
+    "german": "spielen",
+    "note": "vgl.: lūdus"
+  },
+  {
+    "id": 133,
+    "chapter": 5,
+    "latin": "illūdere",
+    "forms": "illūdō, illūsī, illūsus",
+    "isVerb": true,
+    "german": "sein Spiel treiben, verhöhnen",
+    "note": ""
+  },
+  {
+    "id": 134,
+    "chapter": 5,
+    "latin": "mittere",
+    "forms": "mittō, mīsī, missus",
+    "isVerb": true,
+    "german": "schleudern, werfen, schicken",
+    "note": ""
+  },
+  {
+    "id": 135,
+    "chapter": 5,
+    "latin": "cēdere",
+    "forms": "cēdō, cessī, cessum",
+    "isVerb": true,
+    "german": "gehen, weichen, nachgeben",
+    "note": ""
+  },
+  {
+    "id": 136,
+    "chapter": 5,
+    "latin": "accumbere",
+    "forms": "accumbō, accubuī, accubitum",
+    "isVerb": true,
+    "german": "sich zu Tisch legen",
+    "note": "vgl.: incumbere, occumbere, prōcumbere"
+  },
+  {
+    "id": 137,
+    "chapter": 5,
+    "latin": "quattuor (indekl.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "vier",
+    "note": ""
+  },
+  {
+    "id": 138,
+    "chapter": 5,
+    "latin": "scelerātus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "verbrecherisch",
+    "note": "vgl.: scelus"
+  },
+  {
+    "id": 139,
+    "chapter": 5,
+    "latin": "invādere",
+    "forms": "invādō, invāsī, invāsum",
+    "isVerb": true,
+    "german": "eindringen in, losgehen auf, angreifen (vgl. „Invasion“)",
+    "note": ""
+  },
+  {
+    "id": 140,
+    "chapter": 5,
+    "latin": "accēdere",
+    "forms": "accēdō, accessī, accessum",
+    "isVerb": true,
+    "german": "herankommen, anrücken",
+    "note": ""
+  },
+  {
+    "id": 141,
+    "chapter": 5,
+    "latin": "committere",
+    "forms": "committō, commīsī, commissus",
+    "isVerb": true,
+    "german": "zusammenbringen, aufeinander loslassen, anvertrauen",
+    "note": "vgl.: mittere"
+  },
+  {
+    "id": 142,
+    "chapter": 5,
+    "latin": "proelium committere",
+    "forms": "",
+    "isVerb": false,
+    "german": "einen Kampf beginnen, austragen",
+    "note": ""
+  },
+  {
+    "id": 143,
+    "chapter": 5,
+    "latin": "inclūdere",
+    "forms": "inclūdō, inclūsī, inclūsus",
+    "isVerb": true,
+    "german": "einschließen",
+    "note": "vgl.: claudere"
+  },
+  {
+    "id": 144,
+    "chapter": 5,
+    "latin": "interclūdere",
+    "forms": "interclūdō, interclūsī, interclūsus",
+    "isVerb": true,
+    "german": "abschließen, abschneiden",
+    "note": ""
+  },
+  {
+    "id": 145,
+    "chapter": 5,
+    "latin": "omittere",
+    "forms": "omittō, omīsī, omissus",
+    "isVerb": true,
+    "german": "aufgeben, unbeachtet lassen",
+    "note": ""
+  },
+  {
+    "id": 146,
+    "chapter": 5,
+    "latin": "ēvādere",
+    "forms": "ēvādō, ēvāsī, ēvāsum",
+    "isVerb": true,
+    "german": "herausgehen, entkommen",
+    "note": ""
+  },
+  {
+    "id": 147,
+    "chapter": 5,
+    "latin": "incēdere",
+    "forms": "incēdō, incessī, incessum",
+    "isVerb": true,
+    "german": "einhergehen",
+    "note": ""
+  },
+  {
+    "id": 148,
+    "chapter": 5,
+    "latin": "ēlūdere",
+    "forms": "ēlūdō, ēlūsī, ēlūsus",
+    "isVerb": true,
+    "german": "verspotten",
+    "note": ""
+  },
+  {
+    "id": 149,
+    "chapter": 5,
+    "latin": "āmittere",
+    "forms": "āmittō, āmīsī, āmissus",
+    "isVerb": true,
+    "german": "verlieren",
+    "note": ""
+  },
+  {
+    "id": 150,
+    "chapter": 5,
+    "latin": "plaudere",
+    "forms": "plaudō, plausī, plausus",
+    "isVerb": true,
+    "german": "klatschen, Beifall klatschen",
+    "note": ""
+  },
+  {
+    "id": 151,
+    "chapter": 5,
+    "latin": "dīmittere",
+    "forms": "dīmittō, dīmīsī, dīmissus",
+    "isVerb": true,
+    "german": "entlassen; fortschicken, aufgeben",
+    "note": ""
+  },
+  {
+    "id": 152,
+    "chapter": 5,
+    "latin": "prōmittere",
+    "forms": "prōmittō, prōmīsī, prōmissus",
+    "isVerb": true,
+    "german": "versprechen",
+    "note": ""
+  },
+  {
+    "id": 153,
+    "chapter": 5,
+    "latin": "excēdere",
+    "forms": "excēdō, excessī, excessum",
+    "isVerb": true,
+    "german": "herausgehen, sich entfernen",
+    "note": ""
+  },
+  {
+    "id": 154,
+    "chapter": 5,
+    "latin": "discēdere",
+    "forms": "discēdō, discessī, discessum",
+    "isVerb": true,
+    "german": "auseinandergehen, weggehen",
+    "note": ""
+  },
+  {
+    "id": 155,
+    "chapter": 5,
+    "latin": "Dōrēs, -um m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Dorer (griech. Volksstamm)",
+    "note": ""
+  },
+  {
+    "id": 156,
+    "chapter": 5,
+    "latin": "dīxit",
+    "forms": "",
+    "isVerb": false,
+    "german": "er sagte",
+    "note": ""
+  },
+  {
+    "id": 157,
+    "chapter": 5,
+    "latin": "undique (Adv.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "von allen Seiten, von überall her",
+    "note": ""
+  },
+  {
+    "id": 158,
+    "chapter": 5,
+    "latin": "commeātus, -ūs m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Zufuhr",
+    "note": ""
+  },
+  {
+    "id": 159,
+    "chapter": 5,
+    "latin": "concilium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Versammlung (vgl. „Konzil“)",
+    "note": ""
+  },
+  {
+    "id": 160,
+    "chapter": 5,
+    "latin": "occāsiō, -ōnis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Gelegenheit",
+    "note": ""
+  },
+  {
+    "id": 161,
+    "chapter": 5,
+    "latin": "occāsiōnem dīmittere",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Gelegenheit ungenutzt lassen",
+    "note": ""
+  },
+  {
+    "id": 162,
+    "chapter": 5,
+    "latin": "hōc modō",
+    "forms": "",
+    "isVerb": false,
+    "german": "auf diese Weise",
+    "note": "vgl.: modus, omnī modō"
+  },
+  {
+    "id": 163,
+    "chapter": 5,
+    "latin": "expedīre",
+    "forms": "expediō, expedīvī, expedītus",
+    "isVerb": true,
+    "german": "(Hindernisse vor den Füßen wegschaffen) losmachen, fertigmachen, erledigen (vgl. „Expedition“, „Spediteur“)",
+    "note": "vgl.: impedīre, pēs"
+  },
+  {
+    "id": 164,
+    "chapter": 5,
+    "latin": "vestis, -is, -ium f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Gewand, die Kleidung (vgl. „Weste“)",
+    "note": ""
+  },
+  {
+    "id": 165,
+    "chapter": 5,
+    "latin": "agrestis, -is, -e",
+    "forms": "",
+    "isVerb": false,
+    "german": "ländlich, bäurisch",
+    "note": ""
+  },
+  {
+    "id": 166,
+    "chapter": 5,
+    "latin": "indūtus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "angetan, bekleidet",
+    "note": ""
+  },
+  {
+    "id": 167,
+    "chapter": 5,
+    "latin": "Dōrius, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "dorisch",
+    "note": ""
+  },
+  {
+    "id": 168,
+    "chapter": 5,
+    "latin": "contumēliōsus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "beleidigend, schmähend",
+    "note": ""
+  },
+  {
+    "id": 169,
+    "chapter": 5,
+    "latin": "ignōtus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "unbekannt",
+    "note": "vgl.: nōtus, ignōrāre"
+  },
+  {
+    "id": 170,
+    "chapter": 5,
+    "latin": "explēre",
+    "forms": "expleō, explēvī, explētus",
+    "isVerb": true,
+    "german": "erfüllen",
+    "note": ""
+  },
+  {
+    "id": 171,
+    "chapter": 6,
+    "latin": "dūcere",
+    "forms": "dūcō, dūxī, ductus",
+    "isVerb": true,
+    "german": "führen",
+    "note": ""
+  },
+  {
+    "id": 172,
+    "chapter": 6,
+    "latin": "ēdūcere",
+    "forms": "ēdūcō, ēdūxī, ēductus",
+    "isVerb": true,
+    "german": "herausführen",
+    "note": ""
+  },
+  {
+    "id": 173,
+    "chapter": 6,
+    "latin": "dīcere",
+    "forms": "dīcō, dīxī, dictus",
+    "isVerb": true,
+    "german": "sprechen, sagen",
+    "note": ""
+  },
+  {
+    "id": 174,
+    "chapter": 6,
+    "latin": "indīcere",
+    "forms": "indīcō, indīxī, indictus",
+    "isVerb": true,
+    "german": "ansagen",
+    "note": ""
+  },
+  {
+    "id": 175,
+    "chapter": 6,
+    "latin": "regere",
+    "forms": "regō, rēxī, rēctus",
+    "isVerb": true,
+    "german": "(richten) lenken, leiten (vgl. „Regent“)",
+    "note": ""
+  },
+  {
+    "id": 176,
+    "chapter": 6,
+    "latin": "corrigere",
+    "forms": "corrigō, corrēxī, corrēctus",
+    "isVerb": true,
+    "german": "berichtigen, verbessern",
+    "note": ""
+  },
+  {
+    "id": 177,
+    "chapter": 6,
+    "latin": "afflīgere",
+    "forms": "afflīgō, afflīxī, afflīctus",
+    "isVerb": true,
+    "german": "niederschmettern, beschädigen",
+    "note": ""
+  },
+  {
+    "id": 178,
+    "chapter": 6,
+    "latin": "cingere",
+    "forms": "cingō, cīnxī, cīnctus",
+    "isVerb": true,
+    "german": "umgürten, umgeben",
+    "note": ""
+  },
+  {
+    "id": 179,
+    "chapter": 6,
+    "latin": "coniungere",
+    "forms": "coniungō, coniūnxī, coniūnctus",
+    "isVerb": true,
+    "german": "zusammenfügen, verbinden (vgl. „Konjunktion“)",
+    "note": ""
+  },
+  {
+    "id": 180,
+    "chapter": 6,
+    "latin": "disiungere",
+    "forms": "disiungō, disiūnxī, disiūnctus",
+    "isVerb": true,
+    "german": "trennen",
+    "note": ""
+  },
+  {
+    "id": 181,
+    "chapter": 6,
+    "latin": "neglegere",
+    "forms": "neglegō, neglēxī, neglēctus",
+    "isVerb": true,
+    "german": "vernachlässigen, nicht beachten",
+    "note": ""
+  },
+  {
+    "id": 182,
+    "chapter": 6,
+    "latin": "tegere",
+    "forms": "tegō, tēxī, tēctus",
+    "isVerb": true,
+    "german": "decken, bedecken",
+    "note": ""
+  },
+  {
+    "id": 183,
+    "chapter": 6,
+    "latin": "trahere",
+    "forms": "trahō, trāxī, tractus",
+    "isVerb": true,
+    "german": "ziehen, schleppen",
+    "note": ""
+  },
+  {
+    "id": 184,
+    "chapter": 6,
+    "latin": "vehere",
+    "forms": "vehō, vēxī, vectus",
+    "isVerb": true,
+    "german": "fahren, bringen, tragen",
+    "note": ""
+  },
+  {
+    "id": 185,
+    "chapter": 6,
+    "latin": "exstinguere",
+    "forms": "exstinguō, exstīnxī, exstīnctus",
+    "isVerb": true,
+    "german": "(ausstechen) auslöschen, vernichten",
+    "note": ""
+  },
+  {
+    "id": 186,
+    "chapter": 6,
+    "latin": "vīvere",
+    "forms": "vīvō, vīxī, (victūrus)",
+    "isVerb": true,
+    "german": "leben",
+    "note": "vgl.: vīta, victus"
+  },
+  {
+    "id": 187,
+    "chapter": 6,
+    "latin": "mergere",
+    "forms": "mergō, mersī, mersus",
+    "isVerb": true,
+    "german": "tauchen (trans.), versenken",
+    "note": ""
+  },
+  {
+    "id": 188,
+    "chapter": 6,
+    "latin": "spargere",
+    "forms": "spargō, sparsī, sparsus",
+    "isVerb": true,
+    "german": "streuen, ausstreuen",
+    "note": ""
+  },
+  {
+    "id": 189,
+    "chapter": 6,
+    "latin": "vērum dīcere",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Wahrheit sagen (wörtlich?)",
+    "note": ""
+  },
+  {
+    "id": 190,
+    "chapter": 6,
+    "latin": "bellum indīcere",
+    "forms": "",
+    "isVerb": false,
+    "german": "den Krieg erklären",
+    "note": ""
+  },
+  {
+    "id": 191,
+    "chapter": 6,
+    "latin": "gubernātor, -ōris m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Lenker, der Steuermann (vgl. „Gouverneur“)",
+    "note": "vgl.: gubernāre"
+  },
+  {
+    "id": 192,
+    "chapter": 6,
+    "latin": "portus, -ūs m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Hafen (vgl. „Port“)",
+    "note": ""
+  },
+  {
+    "id": 193,
+    "chapter": 6,
+    "latin": "curvus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "gekrümmt, gebogen",
+    "note": ""
+  },
+  {
+    "id": 194,
+    "chapter": 6,
+    "latin": "plērumque",
+    "forms": "",
+    "isVerb": false,
+    "german": "meistens",
+    "note": ""
+  },
+  {
+    "id": 195,
+    "chapter": 6,
+    "latin": "puteus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Brunnen",
+    "note": ""
+  },
+  {
+    "id": 196,
+    "chapter": 6,
+    "latin": "incendium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Brand, die Feuersbrunst",
+    "note": ""
+  },
+  {
+    "id": 197,
+    "chapter": 6,
+    "latin": "sub (m. Abl.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "unter (auf die Frage wo?)",
+    "note": ""
+  },
+  {
+    "id": 198,
+    "chapter": 6,
+    "latin": "praedō, -ōnis m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "(der Beutemacher) der Räuber",
+    "note": ""
+  },
+  {
+    "id": 199,
+    "chapter": 6,
+    "latin": "nummus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Geldstück, die Münze",
+    "note": ""
+  },
+  {
+    "id": 200,
+    "chapter": 6,
+    "latin": "dīligere",
+    "forms": "dīligō, dīlēxī, dīlēctus",
+    "isVerb": true,
+    "german": "lieben",
+    "note": ""
+  },
+  {
+    "id": 201,
+    "chapter": 6,
+    "latin": "distinguere",
+    "forms": "distinguō, distīnxī, distīnctus",
+    "isVerb": true,
+    "german": "(durch Punkte unterscheiden) verzieren, unterscheiden",
+    "note": ""
+  },
+  {
+    "id": 202,
+    "chapter": 6,
+    "latin": "prōtegere",
+    "forms": "prōtegō, prōtēxī, prōtēctus",
+    "isVerb": true,
+    "german": "vorne decken, schützen",
+    "note": ""
+  },
+  {
+    "id": 203,
+    "chapter": 6,
+    "latin": "pergere",
+    "forms": "pergō, perrēxī, perrēctus",
+    "isVerb": true,
+    "german": "fortsetzen, fortfahren",
+    "note": ""
+  },
+  {
+    "id": 204,
+    "chapter": 6,
+    "latin": "cōnfligere",
+    "forms": "cōnflīgō, cōnflīxī, cōnflīctus",
+    "isVerb": true,
+    "german": "zusammenstoßen, kämpfen (vgl. „Konflikt“)",
+    "note": ""
+  },
+  {
+    "id": 205,
+    "chapter": 6,
+    "latin": "sēiungere",
+    "forms": "sēiungō, sēiūnxī, sēiūnctus",
+    "isVerb": true,
+    "german": "trennen",
+    "note": ""
+  },
+  {
+    "id": 206,
+    "chapter": 6,
+    "latin": "abstrahere",
+    "forms": "abstrahō, abstrāxī, abstractus",
+    "isVerb": true,
+    "german": "fortschleppen",
+    "note": ""
+  },
+  {
+    "id": 207,
+    "chapter": 6,
+    "latin": "surgere",
+    "forms": "surgō, surrēxī, surrēctum",
+    "isVerb": true,
+    "german": "aufstehen, sich erheben",
+    "note": ""
+  },
+  {
+    "id": 208,
+    "chapter": 6,
+    "latin": "contrahere",
+    "forms": "contrahō, contrāxī, contractus",
+    "isVerb": true,
+    "german": "zusammenziehen, sammeln",
+    "note": ""
+  },
+  {
+    "id": 209,
+    "chapter": 6,
+    "latin": "dispergere",
+    "forms": "dispergō, dispersī, dispersus",
+    "isVerb": true,
+    "german": "zerstreuen",
+    "note": ""
+  },
+  {
+    "id": 210,
+    "chapter": 6,
+    "latin": "submergere",
+    "forms": "submergō, submersī, submersus",
+    "isVerb": true,
+    "german": "untertauchen (trans.)",
+    "note": ""
+  },
+  {
+    "id": 211,
+    "chapter": 6,
+    "latin": "virtūs, -tūtis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Tüchtigkeit, die Tugend",
+    "note": ""
+  },
+  {
+    "id": 212,
+    "chapter": 6,
+    "latin": "fēlīcitās, -tātis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Glück",
+    "note": ""
+  },
+  {
+    "id": 213,
+    "chapter": 6,
+    "latin": "prōtegere ab hoste",
+    "forms": "",
+    "isVerb": false,
+    "german": "vor dem Feinde schützen",
+    "note": ""
+  },
+  {
+    "id": 214,
+    "chapter": 6,
+    "latin": "servitūs, -tūtis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Sklaverei, die Knechtschaft",
+    "note": "vgl.: servus, serva, servīre"
+  },
+  {
+    "id": 215,
+    "chapter": 6,
+    "latin": "succēdere",
+    "forms": "succēdō, successī, successum",
+    "isVerb": true,
+    "german": "unmittelbar nachrücken, nachfolgen",
+    "note": "vgl.: cēdere"
+  },
+  {
+    "id": 216,
+    "chapter": 6,
+    "latin": "solium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Thron",
+    "note": ""
+  },
+  {
+    "id": 217,
+    "chapter": 6,
+    "latin": "pallium, -ī n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Mantel",
+    "note": ""
+  },
+  {
+    "id": 218,
+    "chapter": 6,
+    "latin": "purpureus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "purpurn",
+    "note": ""
+  },
+  {
+    "id": 219,
+    "chapter": 6,
+    "latin": "tempus, -oris n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "1. die Zeit, 2. die Schläfe",
+    "note": ""
+  },
+  {
+    "id": 220,
+    "chapter": 6,
+    "latin": "aureus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "golden",
+    "note": "vgl.: aurum"
+  },
+  {
+    "id": 221,
+    "chapter": 6,
+    "latin": "timēre, nē",
+    "forms": "",
+    "isVerb": true,
+    "german": "fürchten, daß",
+    "note": ""
+  },
+  {
+    "id": 222,
+    "chapter": 6,
+    "latin": "nūbēs, -is f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Wolke",
+    "note": "vgl.: nūbere"
+  },
+  {
+    "id": 223,
+    "chapter": 6,
+    "latin": "quadrāgintā (undekl.)",
+    "forms": "",
+    "isVerb": false,
+    "german": "vierzig",
+    "note": "vgl.: quattuor"
+  },
+  {
+    "id": 224,
+    "chapter": 6,
+    "latin": "imber, -bris m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Regen, der Regenguß",
+    "note": ""
+  },
+  {
+    "id": 225,
+    "chapter": 6,
+    "latin": "Deucalion, -ōnis m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "Deukalion",
+    "note": ""
+  },
+  {
+    "id": 226,
+    "chapter": 6,
+    "latin": "superesse",
+    "forms": "supersum, superfuī",
+    "isVerb": true,
+    "german": "übrig sein",
+    "note": ""
+  },
+  {
+    "id": 227,
+    "chapter": 6,
+    "latin": "linter, -tris f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Kahn, das Boot",
+    "note": ""
+  },
+  {
+    "id": 228,
+    "chapter": 6,
+    "latin": "Parnāssus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Parnassus (griech. Berg)",
+    "note": ""
+  },
+  {
+    "id": 229,
+    "chapter": 6,
+    "latin": "flūctus, -ūs m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Flut",
+    "note": "vgl.: fluvius, flūmen"
+  },
+  {
+    "id": 230,
+    "chapter": 7,
+    "latin": "stringere",
+    "forms": "stringō, strīnxī, strictus",
+    "isVerb": true,
+    "german": "streifen, zücken",
+    "note": ""
+  },
+  {
+    "id": 231,
+    "chapter": 7,
+    "latin": "pingere",
+    "forms": "pingō, pīnxī, pictus",
+    "isVerb": true,
+    "german": "zeichnen, malen",
+    "note": ""
+  },
+  {
+    "id": 232,
+    "chapter": 7,
+    "latin": "fingere",
+    "forms": "fingō, fīnxī, fictus",
+    "isVerb": true,
+    "german": "formen, bilden, erdichten",
+    "note": ""
+  },
+  {
+    "id": 233,
+    "chapter": 7,
+    "latin": "īnstruere",
+    "forms": "īnstruō, īnstrūxī, īnstrūctus",
+    "isVerb": true,
+    "german": "einrichten, unterweisen",
+    "note": ""
+  },
+  {
+    "id": 234,
+    "chapter": 7,
+    "latin": "fīgere",
+    "forms": "fīgō, fīxī, fīxus",
+    "isVerb": true,
+    "german": "befestigen",
+    "note": ""
+  },
+  {
+    "id": 235,
+    "chapter": 7,
+    "latin": "affīgere",
+    "forms": "affīgō, affīxī, affīxus",
+    "isVerb": true,
+    "german": "anheften",
+    "note": ""
+  },
+  {
+    "id": 236,
+    "chapter": 7,
+    "latin": "flectere",
+    "forms": "flectō, flēxī, flexus",
+    "isVerb": true,
+    "german": "biegen, beugen, umstimmen (vgl. flektieren)",
+    "note": ""
+  },
+  {
+    "id": 237,
+    "chapter": 7,
+    "latin": "nectere",
+    "forms": "nectō, nexī und nexuī, nexus",
+    "isVerb": true,
+    "german": "knüpfen, winden, verbinden",
+    "note": ""
+  },
+  {
+    "id": 238,
+    "chapter": 7,
+    "latin": "pictor, -ōris m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Maler",
+    "note": ""
+  },
+  {
+    "id": 239,
+    "chapter": 7,
+    "latin": "imāgō, -inis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Bild, das Bildnis, das Abbild",
+    "note": ""
+  },
+  {
+    "id": 240,
+    "chapter": 7,
+    "latin": "marmor, -oris n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Marmor",
+    "note": ""
+  },
+  {
+    "id": 241,
+    "chapter": 7,
+    "latin": "aciēs, -ēī f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Schärfe, die Schlachtreihe",
+    "note": "vgl.: ācer, acerbus"
+  },
+  {
+    "id": 242,
+    "chapter": 7,
+    "latin": "aciem īnstruere",
+    "forms": "",
+    "isVerb": false,
+    "german": "(die Schlachtordnung einrichten) das Heer zum Kampf aufstellen",
+    "note": ""
+  },
+  {
+    "id": 243,
+    "chapter": 7,
+    "latin": "pariēs, -ietis m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Wand",
+    "note": ""
+  },
+  {
+    "id": 244,
+    "chapter": 7,
+    "latin": "iter, itineris n.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Weg, der Marsch, die Reise",
+    "note": ""
+  },
+  {
+    "id": 245,
+    "chapter": 7,
+    "latin": "cōnfluere",
+    "forms": "cōnfluō, cōnflūxī, —",
+    "isVerb": true,
+    "german": "zusammenfließen, zusammenströmen",
+    "note": ""
+  },
+  {
+    "id": 246,
+    "chapter": 7,
+    "latin": "dēstringere",
+    "forms": "dēstringō, dēstrīnxī, dēstrictus",
+    "isVerb": true,
+    "german": "(eine Waffe) blank ziehen",
+    "note": ""
+  },
+  {
+    "id": 247,
+    "chapter": 7,
+    "latin": "gladium dēstringere",
+    "forms": "",
+    "isVerb": false,
+    "german": "das Schwert zücken",
+    "note": ""
+  },
+  {
+    "id": 248,
+    "chapter": 7,
+    "latin": "trānsfīgere",
+    "forms": "trānsfīgō, trānsfīxī, trānsfīxus",
+    "isVerb": true,
+    "german": "durchstoßen, durchbohren",
+    "note": ""
+  },
+  {
+    "id": 249,
+    "chapter": 7,
+    "latin": "redūcere",
+    "forms": "redūcō, redūxī, reductus",
+    "isVerb": true,
+    "german": "zurückführen",
+    "note": ""
+  },
+  {
+    "id": 250,
+    "chapter": 7,
+    "latin": "dēflectere",
+    "forms": "dēflectō, dēflēxī, dēflexus",
+    "isVerb": true,
+    "german": "abbiegen (intransitiv), herabbiegen (transitiv)",
+    "note": ""
+  },
+  {
+    "id": 251,
+    "chapter": 7,
+    "latin": "exstruere",
+    "forms": "exstruō, exstrūxī, exstrūctus",
+    "isVerb": true,
+    "german": "errichten, erbauen",
+    "note": ""
+  },
+  {
+    "id": 252,
+    "chapter": 7,
+    "latin": "dēstruere",
+    "forms": "dēstruō, dēstrūxī, dēstrūctus",
+    "isVerb": true,
+    "german": "niederreißen, vernichten",
+    "note": ""
+  },
+  {
+    "id": 253,
+    "chapter": 7,
+    "latin": "annectere",
+    "forms": "annectō, annexuī, annexus",
+    "isVerb": true,
+    "german": "anbinden, anknüpfen",
+    "note": ""
+  },
+  {
+    "id": 254,
+    "chapter": 7,
+    "latin": "dēfīgere",
+    "forms": "dēfīgō, dēfīxī, dēfīxus",
+    "isVerb": true,
+    "german": "festheften",
+    "note": ""
+  },
+  {
+    "id": 255,
+    "chapter": 7,
+    "latin": "cōnectere",
+    "forms": "cōnectō, cōnexuī, cōnexus",
+    "isVerb": true,
+    "german": "verknüpfen, verbinden",
+    "note": ""
+  },
+  {
+    "id": 256,
+    "chapter": 7,
+    "latin": "plānitiēs, -ēī f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Ebene",
+    "note": ""
+  },
+  {
+    "id": 257,
+    "chapter": 7,
+    "latin": "T. (Abk. für Titus)",
+    "forms": "",
+    "isVerb": false,
+    "german": "Titus (röm. Vorname)",
+    "note": ""
+  },
+  {
+    "id": 258,
+    "chapter": 7,
+    "latin": "turma, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Reiterabteilung, die Schwadron",
+    "note": ""
+  },
+  {
+    "id": 259,
+    "chapter": 7,
+    "latin": "explōrāre",
+    "forms": "explōrō, explōrāvī, explōrātus",
+    "isVerb": true,
+    "german": "erkunden, erforschen",
+    "note": ""
+  },
+  {
+    "id": 260,
+    "chapter": 7,
+    "latin": "onustus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "bepackt, beladen",
+    "note": "vgl.: onus, onerāre"
+  },
+  {
+    "id": 261,
+    "chapter": 7,
+    "latin": "ubi (i.d. Erzählung)",
+    "forms": "",
+    "isVerb": false,
+    "german": "sobald, beim Ind. Perf.",
+    "note": ""
+  },
+  {
+    "id": 262,
+    "chapter": 7,
+    "latin": "cōntiō, -ōnis f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Versammlung",
+    "note": ""
+  },
+  {
+    "id": 263,
+    "chapter": 7,
+    "latin": "vultus, -ūs m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Gesichtsausdruck, die Miene",
+    "note": ""
+  },
+  {
+    "id": 264,
+    "chapter": 7,
+    "latin": "disciplīna, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Unterricht, die Zucht, Disziplin",
+    "note": "vgl.: discipulus"
+  },
+  {
+    "id": 265,
+    "chapter": 7,
+    "latin": "mīlitāris, -is, -e",
+    "forms": "",
+    "isVerb": false,
+    "german": "soldatisch, militärisch",
+    "note": ""
+  },
+  {
+    "id": 266,
+    "chapter": 7,
+    "latin": "immodestia, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "(die Unbeherrschtheit) die Unbescheidenheit, der Ungehorsam",
+    "note": "vgl.: modus, modestia"
+  },
+  {
+    "id": 267,
+    "chapter": 7,
+    "latin": "age (Imperat. von agere)",
+    "forms": "",
+    "isVerb": false,
+    "german": "(tu! mach!) wohlan! vorwärts!",
+    "note": ""
+  },
+  {
+    "id": 268,
+    "chapter": 7,
+    "latin": "līctor, -ōris m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Liktor, der Büttel",
+    "note": ""
+  },
+  {
+    "id": 269,
+    "chapter": 7,
+    "latin": "pālus, -ī m.",
+    "forms": "",
+    "isVerb": false,
+    "german": "der Pfahl",
+    "note": ""
+  },
+  {
+    "id": 270,
+    "chapter": 7,
+    "latin": "dēfīxus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "starr, regungslos, festgebannt",
+    "note": ""
+  },
+  {
+    "id": 271,
+    "chapter": 7,
+    "latin": "lacrima, -ae f.",
+    "forms": "",
+    "isVerb": false,
+    "german": "die Träne",
+    "note": ""
+  },
+  {
+    "id": 272,
+    "chapter": 7,
+    "latin": "ex illō tempore",
+    "forms": "",
+    "isVerb": false,
+    "german": "seit jener Zeit",
+    "note": ""
+  },
+  {
+    "id": 273,
+    "chapter": 7,
+    "latin": "Mānliānus, -a, -um",
+    "forms": "",
+    "isVerb": false,
+    "german": "(manlisch) nach Art des Manlius",
+    "note": ""
+  }
+]
